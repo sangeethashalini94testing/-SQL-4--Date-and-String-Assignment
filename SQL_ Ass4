@@ -1,0 +1,11 @@
+Date and String Assignment
+Write a query to display / print only the last name in all caps from "Sanjay Kumar" with padding of "%"
+
+input in query: Sanjay Kumar
+output display: %%KUMAR%%
+
+  Padding;
+
+   SELECT LPAD(RPAD(UPPER(SUBSTRING_INDEX('Sanjay Kumar', ' ', -1)), 7, '%'), 9, '%') AS Result; 
+   
+
